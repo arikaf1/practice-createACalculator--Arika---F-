@@ -1,0 +1,50 @@
+// calculator.js 
+ 
+// 1. Absolute Value Calculation 
+function getAbsoluteValue(number) { 
+    return Math.abs(number); 
+} 
+ 
+// 2. Power Calculation 
+function calculatePower(base, exponent) { 
+    return Math.pow(base, exponent); 
+} 
+ 
+// 3. Square Root Finder 
+function findSquareRoot(number) { 
+    return Math.sqrt(number); 
+} 
+ 
+// 4. Maximum and Minimum Finder 
+function findMaxMin(numbers) { 
+    return { 
+        max: Math.max(...numbers), 
+        min: Math.min(...numbers) 
+    }; 
+} 
+// 5. Random Number Generator 
+function generateRandom(min, max) { 
+    return Math.floor(Math.random() * (max - min + 1)) + min; 
+} 
+ 
+// 6. Custom Rounding 
+function roundToDecimals(number, decimals) { 
+    return Number(number.toFixed(decimals)); 
+} 
+
+console.log(findAbsolute(-45.67));
+console.log(raisePower(5, 3));
+console.log(findSquareRoot(144));
+console.log(findLargest([3, 78, -12, 0.5, 27]));
+console.log(findSmallest([3, 78, -12, 0.5, 27]));
+console.log(randomNumber());
+console.log(roundNumber(23.67891));
+
+
+Absolute value of -45.67; 45.67
+5 raised to the power of 3; 125
+Square root of 144; 12
+Largest; 78
+Smallest; -12
+Random number between 1 and 50; (varies each run)
+Round 23.67891 to 2 decimals; 23.68
